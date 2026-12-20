@@ -21,4 +21,4 @@ python3 main.py
 
 Writes a 1024×1024 PNG to `/output/entry.png`.
 
-Competition: https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a
+Competition: [World's Worst Guard Dog: The Snack Heist on make.fun](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
